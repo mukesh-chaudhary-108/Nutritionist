@@ -7,8 +7,8 @@ export const contactData = {
         line1: "Guwahati, Assam, India"
     },
     socials: {
-        instagram: "https://www.instagram.com/_snehal_khandelwal_?igsh=MXA2dnVlaWJ3eGR0cg==",
-        linkedin: "https://www.linkedin.com/in/dt-snehal-khandelwal-01a4ab247",
+        instagram: "https://www.instagram.com/nt.snehal_khandelwal?igsh=MXA2dnVlaWJ3eGR0cg==",
+        linkedin: "https://www.linkedin.com/in/nt-snehal-khandelwal-01a4ab247/",
         facebook: "https://www.facebook.com/share/1F9p6GB864/", 
         twitter: "#"   // Update this when you have a Twitter/X link
     }

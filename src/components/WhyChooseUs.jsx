@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import { Star, Clock, ShieldCheck, Award } from 'lucide-react';
+import wcimg1 from '../assets/image/wcimg1.jpg';
 
 const reasons = [
     {
@@ -75,7 +76,7 @@ const WhyChooseUs = () => {
                         <div className="relative rounded-[3rem] overflow-hidden shadow-2xl mx-auto max-w-[500px] border-8 border-white dark:border-gray-800 bg-[#fdfbf7] p-4">
                             <div className="overflow-hidden rounded-[2.2rem] h-[600px]">
                                 <img
-                                    src="https://images.unsplash.com/photo-1543362906-acfc16c67564?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    src={wcimg1}
                                     alt="Healthy lifestyle"
                                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-[2s] ease-out"
                                 />

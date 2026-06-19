@@ -1,5 +1,7 @@
 import { motion } from 'framer-motion';
 import { Target, Heart, ArrowRight } from 'lucide-react';
+import aboutimg1 from '../assets/image/about1.jpg';
+import aboutimg2 from '../assets/image/about2.jpg';
 import { Link } from 'react-router-dom';
 
 const AboutSection = () => {
@@ -22,7 +24,7 @@ const AboutSection = () => {
                             {/* Main Image */}
                             <div className="relative z-10 rounded-t-full rounded-b-[40px] overflow-hidden border-8 border-white dark:border-gray-800 shadow-2xl bg-white aspect-[3/4]">
                                 <img
-                                    src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    src={aboutimg1}
                                     alt="Lead Dietitian"
                                     className="w-full h-full object-cover"
                                 />
@@ -35,7 +37,7 @@ const AboutSection = () => {
                                 className="absolute -right-8 top-1/4 w-48 h-48 rounded-full overflow-hidden border-8 border-white dark:border-gray-800 shadow-xl z-20 hidden md:block"
                             >
                                 <img
-                                    src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                                    src={aboutimg2}
                                     alt="Fresh food ingredients"
                                     className="w-full h-full object-cover"
                                 />

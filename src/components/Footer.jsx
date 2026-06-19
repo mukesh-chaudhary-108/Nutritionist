@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Leaf, Mail, Phone, MapPin, Facebook, Twitter, Instagram, Linkedin } from 'lucide-react';
 import { contactData } from '../data/contact';
-import logo from '../assets/logo.png';
+import logo from '../assets/logo2.png';
 
 const Footer = () => {
     return (
@@ -12,11 +12,11 @@ const Footer = () => {
                     {/* Brand Col */}
                     <div className="space-y-6 lg:col-span-1">
                         <Link to="/" className="flex items-center gap-3 group mb-8">
-                            <div className="w-14 h-14 rounded-2xl overflow-hidden shadow-2xl bg-white p-1 transform group-hover:rotate-6 transition-all duration-500">
-                                <img src={logo} alt="Nutricraft Logo" className="w-full h-full object-contain" />
+                            <div className="w-18 h-18 rounded-2xl overflow-hidden shadow-2xl bg-white p-1 transform group-hover:rotate-6 transition-all duration-500">
+                                <img src={logo} alt="Ournutricore Logo" className="w-full h-full object-contain" />
                             </div>
                             <span className="text-3xl font-bold text-white font-serif tracking-tight">
-                                Nutricraft
+                                Ournutricore
                             </span>
                         </Link>
                         <p className="leading-relaxed font-sans text-[15px]">

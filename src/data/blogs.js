@@ -1,12 +1,16 @@
 // src/data/blogs.js
+import { img } from 'framer-motion/client';
+import img1 from '../assets/image/about2.jpg';
+import img2 from '../assets/image/img2.jpg';
+import img3 from '../assets/image/img3.jpg';
+import img4 from '../assets/image/hero2.jpg';
 export const blogs = [
   {
     id: 1,
     title: "Top 10 Superfoods for a Strong Immune System",
     excerpt:
       "Discover the essential superfoods that can help boost your immunity and keep you healthy throughout the year.",
-    image:
-      "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+    image: img1,
     date: "Oct 12, 2023",
     author: "Dr. Jane Doe",
     authorImage:
@@ -14,7 +18,7 @@ export const blogs = [
     category: "Nutrition",
     content: `
             <p>A strong immune system is your body’s first line of defense against illness. While many factors contribute to immunity, nutrition plays a pivotal role. Incorporating nutrient-dense superfoods can provide the vitamins, minerals, and antioxidants your body needs to stay resilient.</p>
-            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Superfoods" style="width:100%; border-radius: 2rem; margin: 2rem 0;" />
+            <img src={img2} alt="Superfoods" style="width:100%; border-radius: 2rem; margin: 2rem 0;" />
             <h3>1. Citrus Fruits</h3>
             <p>Most people turn straight to vitamin C after they’ve caught a cold. That’s because it helps build up your immune system. Vitamin C is thought to increase the production of white blood cells, which are key to fighting infections.</p>
             <h3>2. Red Bell Peppers</h3>
@@ -29,8 +33,7 @@ export const blogs = [
     title: "Understanding Macros: A Beginners Guide",
     excerpt:
       "Learn the basics of macronutrients, how to calculate them, and why they matter for your fitness goals.",
-    image:
-      "https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+    image:  img3,
     date: "Sep 28, 2023",
     author: "Mark Smith",
     authorImage:
@@ -38,7 +41,7 @@ export const blogs = [
     category: "Fitness",
     content: `
             <p>Macronutrients are the nutrients your body needs in larger amounts, namely protein, carbohydrates, and fats. Each of these plays a specific role in how your body functions and performs.</p>
-            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Macros" style="width:100%; border-radius: 2rem; margin: 2rem 0;" />
+            <img src={img4} alt="Macros" style="width:100%; border-radius: 2rem; margin: 2rem 0;" />
             <h3>What are Protein, Carbs, and Fats?</h3>
             <p><strong>Protein:</strong> Essential for building and repairing tissues, including muscle. Each gram of protein provides 4 calories.</p>
             <p><strong>Carbohydrates:</strong> The body’s primary energy source. They are broken down into glucose, which fuels your brain and muscles. Each gram of carbs provides 4 calories.</p>
